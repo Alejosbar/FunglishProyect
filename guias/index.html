@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guías - FUNGLISH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="icon" href="../img/isologo off.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Menú principal">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="../index.html" aria-label="Ir a inicio FUNGLISH">
+                    <img src="../img/isologo off.jpg" alt="Logo FUNGLISH" class="logo me-2" width="50" height="50">
+                    <span class="brand-text">FUNGLISH</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto" id="main-nav"><!-- El script auth.js llenará esto --></ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-5">
+        <section class="guides-intro py-5 bg-light text-center">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center mb-4">
+                        <li class="breadcrumb-item"><a href="../estudiantes.html">Estudiantes</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Guías</li>
+                    </ol>
+                </nav>
+                <h1 class="mb-4">Guías Educativas</h1>
+                <p class="lead">Material descargable para padres y docentes con consejos prácticos y actividades</p>
+            </div>
+        </section>
+
+        <section class="guides-search py-5">
+            <div class="container">
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control" id="searchInput" placeholder="Buscar guías...">
+                    </div>
+                    <div class="col-md-6">
+                        <select class="form-select" id="categoryFilter">
+                            <option value="">Todas las categorías</option>
+                            <option value="edad-3">Para 3 Años</option>
+                            <option value="edad-4">Para 4 Años</option>
+                            <option value="edad-5">Para 5 Años</option>
+                            <option value="vocabulario">Vocabulario</option>
+                            <option value="desarrollo">Desarrollo</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row" id="guidesList">
+                    <!-- Guías para 3 Años -->
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-3">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Colors (3 Años)</h5><p class="card-text">¡Descubre el mundo mágico de los colores! 🌈</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="3-anos-colors.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-3">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Numbers (3 Años)</h5><p class="card-text">¡Aprender los números nunca fue tan divertido! 🔢🎉</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="3-anos-numbers.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="desarrollo,edad-3">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Body Parts (3 Años)</h5><p class="card-text">📗 Descubre las partes del cuerpo con este PDF.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="3-anos-body-parts.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="escuela,edad-3">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Simple Commands (3 Años)</h5><p class="card-text">📘 Aprende comandos simples en inglés.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="3-anos-commands.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-3">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Animals (3 Años)</h5><p class="card-text">🦁 ¡Explora el mundo animal! 🌍.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="3-anos-animals.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+
+                    <!-- Guías para 4 Años -->
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-4">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Colors (4 Años)</h5><p class="card-text">¡Descubre el mundo mágico de los colores! 🌈</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="4-anos-colors.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                     <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-4">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Numbers (4 Años)</h5><p class="card-text">¡Aprender los números nunca fue tan divertido! 🔢🎉</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="4-anos-numbers.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="desarrollo,edad-4">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Body Parts (4 Años)</h5><p class="card-text">📗 Descubre las partes del cuerpo con este PDF.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="4-anos-body-parts.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="escuela,edad-4">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Simple Commands (4 Años)</h5><p class="card-text">📘 Aprende comandos simples en inglés.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="4-anos-commands.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-4">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Animals (4 Años)</h5><p class="card-text">🦁 ¡Explora el mundo animal! 🌍.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="4-anos-animals.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+
+                    <!-- Guías para 5 Años -->
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-5">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Colors & Shapes (5 Años)</h5><p class="card-text">¡Explora colores y formas geométricas! 🌈🔷</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="5-anos-colors-shapes.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-5">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Advanced Numbers (5 Años)</h5><p class="card-text">¡Contemos más allá del 10 y hagamos sumas simples! ➕</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="5-anos-numbers.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="desarrollo,edad-5">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">My Family & Me (5 Años)</h5><p class="card-text">📗 Aprende a describir a tu familia y a ti mismo.</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="5-anos-family.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="escuela,edad-5">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Simple Sentences (5 Años)</h5><p class="card-text">📘 ¡Construye tus primeras oraciones en inglés!</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="5-anos-sentences.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                    <div class="col-md-4 mb-4 guide-item" data-category="vocabulario,edad-5">
+                        <div class="card h-100"><div class="card-body">
+                            <h5 class="card-title">Wild Animals (5 Años)</h5><p class="card-text">🦁 ¡Conoce a los animales de la selva y la sabana! 🐘</p>
+                            <a href="#" class="btn btn-primary download-btn" data-file="5-anos-wild-animals.pdf">Descargar PDF</a>
+                        </div></div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <div class="container footer-container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <p style="font-size: 1.5rem;">
+                        <strong>
+                            “<span style="color: var(--color-claro);">Little</span>
+                            <span style="color: #CFF0E6;">minds,</span>
+                            <span style="color: var(--color-acento);">big</span>
+                            <span style="color: #A0B2E8;">fun</span>
+                            <span style="color: #FADAB4;">finds”</span></strong>
+                    </p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <ul class="list-unstyled">
+                        <li><a href="../docs/politica-privacidad.pdf" target="_blank" rel="noopener noreferrer">Política de Privacidad</a></li>
+                        <li><a href="../docs/terminos-servicio.pdf" target="_blank" rel="noopener noreferrer">Términos de Servicio</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="footer-social-icons">
+                        <a href="https://www.tiktok.com/@funglish_edu?_t=ZS-901Xme0soMc&_r=1" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://x.com/Funglish_edu?t=b0_HTulqEncVuxSZj8YKxw&s=09" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.instagram.com/funglish_col?igsh=MW9oNzlxMmprODVlNw==" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">&copy; <strong> 2025 FUNGLISH. Todos los derechos reservados.</strong> </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/guides.js"></script>
+</body>
+</html>

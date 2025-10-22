@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards para 4 Años - FUNGLISH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/flashcards.css">
+    <link rel="icon" href="../img/isologo off.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Menú principal">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="../index.html" aria-label="Ir a inicio FUNGLISH">
+                    <img src="../img/isologo off.jpg" alt="Logo FUNGLISH" class="logo me-2" width="50" height="50">
+                    <span class="brand-text">FUNGLISH</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto" id="main-nav">
+                        <!-- El script auth.js llenará esto -->
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenedor del Temporizador de Actividad -->
+    <div id="activityTimerContainer" class="activity-timer-container d-none">
+        <i class="bi bi-clock-history"></i>
+        <span id="activityTimerDisplay">15:00</span>
+    </div>
+
+    <main>
+        <section class="flashcards-intro pt-5 pb-1 bg-light text-center">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center mb-4">
+                        <li class="breadcrumb-item"><a href="../estudiantes.html">Estudiantes</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Flashcards para 4 Años</li>
+                    </ol>
+                </nav>
+                <h1 style="color: #ffd4a0;" class="mb-4">Flashcards para 4 Años</h1>
+                <p class="lead">¡Toca la tarjeta para ver su traducción!</p>
+            </div>
+        </section>
+
+        <section class="explore-mode py-5" id="flashcardContainer">
+            <div class="container">
+                <div class="flashcard-viewer text-center">
+                    <!-- Tarjeta que se voltea -->
+                    <div class="flashcard" id="exploreCard">
+                        <div class="flashcard-inner">
+                            <!-- Cara Frontal -->
+                            <div class="flashcard-front">
+                                <div id="exploreImage" class="flashcard-image" aria-label="Emoji de la flashcard"></div>
+                                <h3 id="exploreWord" class="flashcard-word">Word</h3>
+                            </div>
+                            <!-- Cara Trasera -->
+                            <div class="flashcard-back">
+                                <h3 id="exploreTranslation" class="flashcard-translation">Traducción</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controles de Navegación -->
+                    <div class="mt-4">
+                        <button class="btn btn-secondary me-2" id="prevCard" disabled>Anterior</button>
+                        <button class="btn btn-primary" id="flipCardBtn">Voltear</button>
+                        <button class="btn btn-secondary ms-2" id="nextCard">Siguiente</button>
+                    </div>
+                    <!-- Botón para volver a actividades -->
+                    <div class="text-center mt-4">
+                        <a href="../estudiantes.html" class="btn btn-secondary">Volver</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <div class="container footer-container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <p style="font-size: 1.5rem;">
+                        <strong>
+                            “<span style="color: var(--color-claro);">Little</span>
+                            <span style="color: #CFF0E6;">minds,</span>
+                            <span style="color: var(--color-acento);">big</span>
+                            <span style="color: #A0B2E8;">fun</span>
+                            <span style="color: #FADAB4;">finds”</span></strong>
+                    </p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <ul class="list-unstyled">
+                        <li><a href="../docs/politica-privacidad.pdf" target="_blank" rel="noopener noreferrer">Política de Privacidad</a></li>
+                        <li><a href="../docs/terminos-servicio.pdf" target="_blank" rel="noopener noreferrer">Términos de Servicio</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="footer-social-icons">
+                        <a href="https://www.tiktok.com/@funglish_edu?_t=ZS-901Xme0soMc&_r=1" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="https://x.com/Funglish_edu?t=b0_HTulqEncVuxSZj8YKxw&s=09" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="https://www.instagram.com/funglish_col?igsh=MW9oNzlxMmprODVlNw==" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center mb-0" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">&copy; <strong> 2025 FUNGLISH. Todos los derechos reservados.</strong> </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/flashcards.js"></script>
+</body>
+</html>

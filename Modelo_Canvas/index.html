@@ -1,0 +1,160 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Modelo Canvas Interactivo</title>
+      <!-- CSS de Bootstrap -->
+      <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+      />
+      <!-- Iconos de Bootstrap -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+      <!-- CSS Personalizado -->
+      <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+      <main class="scroll-container">
+        <!-- Sección de Introducción -->
+        <section id="intro" class="min-vh-100 d-flex align-items-center justify-content-center position-relative overflow-hidden text-white text-center">
+          <div class="background-image-container">
+            <img src="logo oficial.png" alt="Business presentation background" class="w-100 h-100 object-cover">
+            <div class="background-overlay"></div>
+          </div>
+          <div class="container z-1">
+            <div class="mb-5 animated-item" data-animation="scale-in">
+              <div class="icon-wrapper-intro">
+                <i class="bi bi-lightbulb-fill fs-1"></i>
+              </div>
+            </div>
+            <h1 class="display-3 fw-bold mb-4 animated-item" data-animation="fade-in-up" data-delay="200">Modelo Canvas</h1>
+            <p class="lead mb-5 mx-auto animated-item" style="max-width: 50rem;" data-animation="fade-in-up" data-delay="400">
+              Bienvenidos a la presentación de FUNGLISH. Aquí les mostraremos, a través del Modelo Canvas, cómo nuestra idea cobra vida: desde quiénes somos hasta cómo vamos a generar valor y lograr que este proyecto sea un éxito.
+            </p>
+            <div class="animated-item" data-animation="fade-in-up" data-delay="600">
+              <button id="startButton" class="btn btn-light btn-lg rounded-pill px-4 py-3">
+                Comenzar Presentación <i class="bi bi-arrow-down ms-2"></i>
+              </button>
+            </div>
+            <div class="arrow-down-animated">
+              <i class="bi bi-arrow-down fs-2"></i>
+            </div>
+          </div>
+        </section>
+
+        <!-- Las secciones del Canvas se inyectarán aquí con JavaScript -->
+        <div id="canvas-sections-container"></div>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="min-vh-100 d-flex align-items-center justify-content-center py-5 contact-section-bg">
+          <div class="container">
+            <div class="text-center mb-5 animated-item" data-animation="fade-in-up">
+              <h2 class="display-4 fw-bold text-primary mb-4">¿Listo para colaborar?</h2>
+              <p class="lead text-muted mx-auto" style="max-width: 40rem;">
+                Contacta con nosotros para discutir cómo podemos implementar este modelo de negocio juntos y crear valor para tu organización.
+              </p>
+            </div>
+            <div class="row g-5 align-items-center">
+              <div class="col-lg-6 animated-item" data-animation="fade-in-left">
+                <div class="card p-4 shadow-sm">
+                  <div class="card-body">
+                    <h3 class="card-title fs-4 fw-bold mb-4">Envíanos un mensaje</h3>
+                    <form class="row g-3">
+                      <div class="col-md-6">
+                        <input type="text" class="form-control" placeholder="Nombre">
+                      </div>
+                      <div class="col-md-6">
+                        <input type="text" class="form-control" placeholder="Apellido">
+                      </div>
+                      <div class="col-12">
+                        <input type="email" class="form-control" placeholder="Email">
+                      </div>
+                      <div class="col-12">
+                        <input type="text" class="form-control" placeholder="Empresa">
+                      </div>
+                      <div class="col-12">
+                        <textarea class="form-control" placeholder="Mensaje" rows="5"></textarea>
+                      </div>
+                      <div class="col-12">
+                        <button type="submit" class="btn btn-primary w-100 btn-lg">
+                          Enviar mensaje <i class="bi bi-send-fill ms-2"></i>
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="d-grid gap-4">
+                  <div class="card p-3 shadow-sm animated-item" data-animation="fade-in-right" data-delay="200">
+                    <div class="d-flex align-items-center">
+                      <div class="icon-wrapper-contact bg-primary text-white me-3">
+                        <i class="bi bi-envelope-fill fs-5"></i>
+                      </div>
+                      <div>
+                        <h4 class="fw-semibold mb-0 fs-5">Email</h4>
+                        <p class="text-muted mb-0">funglish.edu.co@gmail.com</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card p-3 shadow-sm animated-item" data-animation="fade-in-right" data-delay="400">
+                    <div class="d-flex align-items-center">
+                      <div class="icon-wrapper-contact bg-primary text-white me-3">
+                        <i class="bi bi-telephone-fill fs-5"></i>
+                      </div>
+                      <div>
+                        <h4 class="fw-semibold mb-0 fs-5">Teléfono</h4>
+                        <p class="text-muted mb-0">+57 310 8090855</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="text-center p-4 rounded-3 text-white bg-primary-gradient mt-3 animated-item" data-animation="fade-in-up" data-delay="800">
+                    <h4 class="fs-5 fw-bold mb-2">¡Gracias por tu interés!</h4>
+                    <p class="opacity-75 mb-0">Responderemos a tu consulta en menos de 24 horas habiles</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Navegación -->
+      <div id="navigation" class="position-fixed bottom-0 start-50 translate-middle-x p-3" style="display: none; z-index: 1030;">
+        <div class="btn-toolbar justify-content-center" role="toolbar">
+          <div class="btn-group me-2 shadow-sm" role="group">
+            <button type="button" id="prevButton" class="btn btn-light">
+              <i class="bi bi-arrow-left"></i>
+            </button>
+          </div>
+          <div class="btn-group me-2 shadow-sm" role="group">
+            <button type="button" class="btn btn-light dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+              <span id="currentSectionTitle"></span>
+            </button>
+            <ul id="section-titles-list" class="dropdown-menu">
+              <!-- Los títulos se inyectarán aquí -->
+            </ul>
+          </div>
+          <div class="btn-group shadow-sm" role="group">
+            <button type="button" id="nextButton" class="btn btn-light">
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- JS de Bootstrap -->
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"
+      ></script>
+      <!-- JS Personalizado -->
+      <script src="script.js"></script>
+    </body>
+  </html>
+  
